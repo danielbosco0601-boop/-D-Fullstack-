@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMISSION FORM</title>
+</head>
+<body>
+    <div><strong>FORM DETAILS</strong></div>
+    <hr/>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" placeholder = "Enter in Caps">
+        <br/><br/>
+        <label for="gender" >Gender:</label>
+        <input type = "radio" name="gender"/>Male
+        <input type = "radio" name="gender"/>Female
+        <input type = "radio" name="gender"/>others
+        <br/><br/>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="phone">Phone:</label>
+        <input type="number" maxlength="10" minlength="10">
+        <br><br>
+        <label for="skills">Skills:</label>
+        <input type ="checkbox" name ="skills"/>HTML
+        <input type ="checkbox" name ="skills"/>CSS
+        <input type ="checkbox" name ="skills"/>JAVA
+        <input type ="checkbox" name ="skills"/>ReactJS
+        <input type ="checkbox" name ="skills"/>PYTHON
+        <br/><br/>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
