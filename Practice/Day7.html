@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERSONAL DETAILS</title>
+</head>
+<body>
+    <header><mark>PERSONAL DETAILS:</mark></header>
+    <br/>
+    <hr/>
+    
+    <form>
+        <label for="name"><strong>Name:</strong></label>
+        <input type="text" placeholder = "Enter in Caps" required>
+        <br/><br/>
+        <label for="gender"><strong>Gender:</strong></label>
+        <input type = "radio" name="gender" required/>Male
+        <input type = "radio" name="gender" required/>Female
+        <input type = "radio" name="gender" required/>Others
+        <br/><br/>
+        <label for="dob"><strong>Date of Birth:</strong></label>
+        <input type = "date" />
+        <br/><br/>
+        <label for="email"><strong>Email:</strong></label>
+        <input type="email" name="email"/>
+        <br><br>
+        <label for="password"><strong>Password:</strong></label>
+        <input type="password" name="password" />
+        <br><br>
+        <label for="phone"><strong>Phone:</strong></label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" minlength="10" placeholder="Enter only 10 digits" required/>
+        <br><br>
+        <label for="skills"><strong>Skills:</strong></label></br>
+        <input type ="radio" name ="skills" required/>HTML</br>
+        <input type ="radio" name ="skills" required/>CSS</br>
+        <input type ="radio" name ="skills" required/>JAVA</br>
+        <input type ="radio" name ="skills" required/>REACTJS</br>
+        <input type ="radio" name ="skills" required/>PYTHON</br>
+        <br/><br/>
+        <label for="batch"><strong>Batch:</strong></label>
+        <select id = "batch" name="batch" required>
+        <option value="">Select a batch</option>
+        <option value="batch-a">Batch A</option>
+        <option value="batch-b">Batch B</option>
+        <option value="batch-c">Batch C</option>
+        </select>
+        <br/><br/>
+        <label for="address"><strong>Address:</strong></label>
+        <br>
+        <textarea name="address" rows="4" cols="30"></textarea>
+        <br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

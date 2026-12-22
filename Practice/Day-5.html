@@ -10,7 +10,7 @@
     <!-- HEADER -->
     <header>
         <h1>FOODIE HUB</h1>
-        <p>Delicious Food, Happy Moments!</p>
+        <p><h2>Delicious Food, Happy Moments!</h2></p>
 
         <!-- NAVIGATION -->
         <nav>
@@ -31,8 +31,8 @@
         <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
         alt="Restaurant Interior" width="400" height="200">
 
-        <p>Welcome to Foodie Hub! Enjoy delicious food
-        prepared with fresh ingredients and love.</p>
+        <p><strong>Welcome to Foodie Hub! Enjoy delicious food
+        prepared with fresh ingredients and love</strong>.</p>
 
         <ul>
             <li>Fresh Ingredients</li>
@@ -53,7 +53,7 @@
         <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800"
         alt="Delicious Pizza" width="400" height="200">
 
-        <p>Explore our delicious food varieties:</p>
+        <p><strong>Explore our delicious food varieties</strong>:</p>
 
         <ol>
             <li>Pizza</li>
@@ -75,7 +75,7 @@
         <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
         alt="Special Pizza" width="400" height="200">
 
-        <p>Try our customer favourite dishes:</p>
+        <p><strong>Try our customer favourite dishes</strong>:</p>
 
         <ul>
             <li>Cheese Burst Pizza</li>
@@ -148,18 +148,18 @@
         <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=800"
         alt="Food Order" width="400" height="200">
 
-        <p>Fill out the form to place your food order:</p>
+        <p><strong>Fill out the form to place your food order</strong>:</p>
 
         <form>
-            <label>Name:</label>
+            <label><strong>Name</strong>:</label>
             <input type="text" placeholder="Enter your name" required>
             <br><br>
 
-            <label>Email:</label>
+            <label><strong>Email</strong>:</label>
             <input type="email" placeholder="Enter your email" required>
             <br><br>
 
-            <label>Food Item:</label>
+            <label><strong> Item</strong>:</label>
             <select required>
                 <option value="">Select Food</option>
                 <option>Pizza</option>
@@ -170,15 +170,19 @@
             </select>
             <br><br>
 
-            <label>Quantity:</label>
+            <label><strong>Quantity</strong>:</label>
             <input type="number" min="1" required>
             <br><br>
 
-            <label>Delivery Address:</label>
+            <label for="phone"><strong>Phone:</strong></label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" minlength="10" placeholder="Enter only 10 digits"/>
+            <br></br>
+
+            <label><strong>Delivery Address</strong>:</label>
             <textarea rows="3" cols="25"></textarea>
             <br><br>
 
-            <label>Payment Method:</label>
+            <label><strong>Payment Method</strong>:</label>
             <input type="radio" name="payment" value="Cash">Cash
             <input type="radio" name="payment" value="UPI">UPI
             <input type="radio" name="payment" value="UPI">Card
