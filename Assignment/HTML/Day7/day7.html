@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Workshop Registration</title>
+</head>
+<body>
+    <h1>Web Development Workshop Registration</h1>
+    <p>Fill out the form to register for an upcoming workshop.</p>
+
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required><br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="experience">Experience Level:</label>
+        <select id="experience" name="experience" required>
+            <option value="">Choose your level</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select><br><br>
+
+        <p>Topics you’re interested in:</p>
+        <input type="checkbox" id="html" name="topics" value="HTML">
+        <label for="html">HTML</label>
+        <input type="checkbox" id="css" name="topics" value="CSS">
+        <label for="css">CSS</label>
+        <input type="checkbox" id="javascript" name="topics" value="JavaScript">
+        <label for="javascript">JavaScript</label><br><br>
+
+        <label for="workshop-date">Preferred Workshop Date:</label>
+        <input type="date" id="workshop-date" name="workshop-date" required><br><br>
+
+        <label for="goals">What would you like to learn?</label><br>
+        <textarea id="goals" name="goals" rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+    </form>
+</body>
+</html>
