@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Responsive Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="loader" id="loader" role="status" aria-label="Loading gallery">
+    <div class="spinner"></div>
+  </div>
+
+  <h1 class="heading">Nature Gallery</h1>
+
+  
+  <main class="gallery">
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/Mountains.jpg">
+      </div>
+      <figcaption>Mountains</figcaption>
+    </figure>
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/sunset.jpg">
+      </div>
+      <figcaption>Ocean Sunset</figcaption>
+    </figure>
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/forest.jpg">
+      </div>
+      <figcaption>Pine Forest</figcaption>
+    </figure>
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/dunes.jpg">
+        </div>
+      <figcaption>Desert Dunes</figcaption>
+    </figure>
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/falls.jpg">
+      </div>
+      <figcaption>Waterfall</figcaption>
+    </figure>
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/flowers.jpg">
+      </div>
+      <figcaption>Flower Meadow</figcaption>
+    </figure>
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/moonlit.jpg">
+      </div>
+      <figcaption>Moonlit Night</figcaption>
+    </figure>
+
+    <figure class="card">
+      <div class="frame">
+        <img src="../assets/tree.jpg">
+      </div>
+      <figcaption>Autumn Tree</figcaption>
+    </figure>
+
+  </main>
+
+  <script>
+    
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        document.getElementById("loader").classList.add("hidden");
+      }, 1200);
+    });
+  </script>
+</body>
+</html>

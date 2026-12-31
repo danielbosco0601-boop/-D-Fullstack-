@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef1ee;
+  color: #1d2b26;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 32px;
+}
+
+
+.products {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(29, 43, 38, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 14px 28px rgba(29, 43, 38, 0.18);
+}
+
+
+.card-image {
+  flex-shrink: 0;
+  height: 170px;
+  margin: 14px 14px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-image img {
+  transform: scale(1.12);
+}
+
+
+.card-body {
+  position: relative;
+  z-index: 1;              
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 20px;
+  background: #ffffff;
+}
+
+.card-body h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 8px;
+  transform-origin: left center;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #17694f;
+  line-height: 1.3;
+  margin-bottom: 18px;
+  transform-origin: left center;
+  transition: transform 0.3s ease;
+}
+
+
+.card:hover h2 {
+  transform: scale(1.08);
+  color: #17694f;
+}
+
+.card:hover .price {
+  transform: scale(1.12);
+}
+
+
+.buy-btn {
+  width: 100%;
+  margin-top: auto;        
+  padding: 12px;
+  font: inherit;
+  font-weight: 600;
+  color: white;
+  background: #17694f;
+  border: 2px solid #17694f;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease, color 0.3s ease;
+}
+
+.buy-btn:hover {
+  background: white;
+  color: #17694f;
+}
+
+.buy-btn:focus-visible {
+  outline: 3px solid #e09f3e;
+  outline-offset: 2px;
+}
+
+
+@media (min-width: 600px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
